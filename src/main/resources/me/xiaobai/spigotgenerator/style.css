@@ -1,0 +1,84 @@
+/* 全局样式 */
+.root {
+    -fx-background-color: #0f1115;
+    -fx-font-family: "Segoe UI", "Inter", "JetBrains Mono", system-ui;
+}
+
+.main-container {
+    -fx-background-color: #0f1115;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #2a2e36;
+    -fx-border-width: 1;
+}
+
+.brand-icon {
+    -fx-effect: dropshadow(gaussian, rgba(92, 158, 255, 0.4), 20, 0.2, 0, 8);
+}
+
+/* 核心按钮样式 */
+.primary-button {
+    -fx-background-radius: 40px;
+    -fx-font-size: 14px;
+    -fx-font-weight: normal;
+    -fx-padding: 10px 28px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0, 0, 2);
+}
+
+.primary-button-new {
+    -fx-background-color: linear-gradient(to right, #2c5a9e, #1e3a6b);
+    -fx-text-fill: white;
+    -fx-border-color: #4c9eff;
+    -fx-border-width: 1px;
+    -fx-border-radius: 40px;
+}
+
+.primary-button-new:hover {
+    -fx-background-color: linear-gradient(to right, #3a6eb5, #2a4d82);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.primary-button-open {
+    -fx-background-color: linear-gradient(to right, #2d3136, #1f2226);
+    -fx-text-fill: #e0e0e0;
+    -fx-border-color: #4a4e54;
+    -fx-border-width: 1px;
+    -fx-border-radius: 40px;
+}
+
+.primary-button-open:hover {
+    -fx-background-color: linear-gradient(to right, #3c4148, #2a2e33);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* 卡片样式 */
+.feature-card {
+    -fx-background-color: #1a1d24;
+    -fx-background-radius: 24px;
+    -fx-border-color: #2a2e36;
+    -fx-border-width: 1px;
+    -fx-border-radius: 24px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0, 0, 4);
+    -fx-cursor: hand;
+    -fx-transition: all 0.2s ease;
+}
+
+.feature-card:hover {
+    -fx-background-color: #242831;
+    -fx-border-color: #4c9eff;
+    -fx-translate-y: -4px;
+    -fx-effect: dropshadow(gaussian, rgba(76, 158, 255, 0.3), 15, 0, 0, 8);
+}
+
+.card-icon {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 5, 0, 0, 2);
+}
+
+.card-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: 400;
+    -fx-text-fill: #d0d8ec;   /* 提亮，提升可读性 */
+}
